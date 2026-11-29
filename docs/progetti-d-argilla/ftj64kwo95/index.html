@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>La Libreria Completa di Progetti d&#x27;Argilla</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* HUB DE ENTREGA: la única URL que recibe el comprador. Sin OTOs, sin contactos, noindex. */
+:root{--bg:#FDF8F2;--paper:#FFFFFF;--ink:#1A0F08;--ink-soft:#5B4A3F;--accent:#C8722A;--accent-dark:#1E0E07;--line:#E9DFD3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--bg);color:var(--ink)}
+body{font-family:'Inter',-apple-system,Arial,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:'Poppins',Georgia,serif;line-height:1.15;letter-spacing:-.01em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 16px}
+.hero{background:linear-gradient(160deg,var(--accent-dark),var(--accent));color:var(--paper);padding:48px 0 64px;text-align:center}
+.hero .kicker{display:inline-block;border:1px solid rgba(255,255,255,.5);border-radius:99px;padding:5px 14px;font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px}
+.hero h1{font-size:clamp(28px,6vw,48px);margin-bottom:10px}
+.hero p{font-size:18px;opacity:.93;max-width:640px;margin:0 auto}
+.stats{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:22px}
+.stats span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);border-radius:99px;padding:8px 16px;font-weight:700;font-size:15px}
+.core{position:relative;margin:-36px auto 36px;background:var(--paper);border:2px solid var(--accent);border-radius:20px;padding:26px;display:grid;grid-template-columns:180px 1fr;gap:24px;align-items:center;box-shadow:0 18px 40px rgba(0,0,0,.10)}
+.core img{width:100%;border-radius:10px;box-shadow:0 8px 20px rgba(0,0,0,.18);display:block}
+.core .ph{aspect-ratio:2/3;border-radius:10px;background:linear-gradient(160deg,var(--accent),var(--accent-dark))}
+.tag{display:inline-block;background:var(--accent);color:var(--paper);border-radius:99px;padding:4px 12px;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;margin-bottom:10px}
+.core h2{font-size:clamp(22px,4vw,32px);margin-bottom:8px}
+.core p{color:var(--ink-soft);margin-bottom:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:12px 26px;border-radius:12px;background:var(--accent);color:var(--paper);font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 4px 0 var(--accent-dark)}
+.btn:hover{filter:brightness(1.05)}
+.sec{margin:0 0 40px}
+.sec h2{font-size:clamp(22px,4vw,30px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px;text-decoration:none;transition:transform .12s,border-color .12s}
+.card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card .n{font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:19px}
+.card p{color:var(--ink-soft);font-size:15px;flex:1}
+.card .go{font-weight:800;color:var(--accent-dark)}
+.card .btn{width:100%;min-height:46px;padding:10px 16px;font-size:16px}
+.acciones{display:inline-flex;flex-direction:column;align-items:stretch}
+.card .acciones{display:flex}
+.ver{display:block;margin-top:10px;font-weight:800;color:var(--accent-dark);text-decoration:none;text-align:center}
+.card .ver{margin-top:8px}
+.pasos{counter-reset:p;list-style:none;display:grid;gap:10px}
+.pasos li{counter-increment:p;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;position:relative}
+.pasos li::before{content:counter(p);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--paper);font-weight:800;display:flex;align-items:center;justify-content:center}
+.foot{text-align:center;color:var(--ink-soft);font-size:13px;padding:10px 0 40px}
+@media (max-width:640px){.core{grid-template-columns:1fr;text-align:center;padding:20px}.core img,.core .ph{max-width:170px;margin:0 auto}.btn{width:100%}.acciones{display:flex}}
+.hero{background:linear-gradient(160deg,#1E0E07,#3D2010)}.top{background:#1E0E07}.btn,.btn.primary{background:#C8722A;color:#fff}.btn:hover{background:#B5641F;filter:none}.tag,.kicker{background:#C8722A;color:#fff}.card .n{color:#C8722A}.ver,.card .go,.btn.ghost{color:#9A5216}.pasos li::before{background:#C8722A}</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">Benvenuto in Progetti d&#x27;Argilla</span>
+    <h1>La Libreria Completa di Progetti d&#x27;Argilla</h1>
+    <p>154 sagome di ceramica a grandezza naturale in 5 collezioni, più i 5 bonus e la licenza commerciale. Scaricale, stampale al 100% e inizia a creare.</p>
+    <div class="stats"><span>154 sagome 1:1</span><span>5 collezioni</span><span>5 bonus</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="sec" style="margin-top:32px"><h2>Le 5 collezioni</h2><div class="grid"><div class="card"><span class="n">Collezione 1 · 70 progetti</span><h3>Cucina</h3><p>Tazze, tazzoni, ciotole, piatti, teiere e barattoli per la tavola e la dispensa.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/223vfz11v5/progetti-d-argilla-cucina-A4.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/223vfz11v5/progetti-d-argilla-cucina-Letter.pdf" download>⬇ Formato US Letter</a><a class="ver" href="../../progetti-d-argilla/223vfz11v5/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Collezione 2 · 31 progetti</span><h3>Casa</h3><p>Bagno, scrivania, gioielli e laboratorio: portapenne, scatole, svuotatasche, porta telefono.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/0ovplbns14/progetti-d-argilla-casa-A4.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/0ovplbns14/progetti-d-argilla-casa-Letter.pdf" download>⬇ Formato US Letter</a><a class="ver" href="../../progetti-d-argilla/0ovplbns14/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Collezione 3 · 26 progetti</span><h3>Vasi</h3><p>Vasi da tavola, bottiglie e fiasche, monofiore e vasi a stelo.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/nhelzmqnbl/progetti-d-argilla-vasi-A4.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/nhelzmqnbl/progetti-d-argilla-vasi-Letter.pdf" download>⬇ Formato US Letter</a><a class="ver" href="../../progetti-d-argilla/nhelzmqnbl/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Collezione 4 · 16 progetti</span><h3>Vasi per piante</h3><p>Vasetti, vasi da appendere e da parete, portatalee e fioriere.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/3ko3clv5on/progetti-d-argilla-piante-A4.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/3ko3clv5on/progetti-d-argilla-piante-Letter.pdf" download>⬇ Formato US Letter</a><a class="ver" href="../../progetti-d-argilla/3ko3clv5on/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Collezione 5 · 11 progetti</span><h3>Illuminazione</h3><p>Lanterne traforate, applique e portacandele.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/gcst89wivj/progetti-d-argilla-illuminazione-A4.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/gcst89wivj/progetti-d-argilla-illuminazione-Letter.pdf" download>⬇ Formato US Letter</a><a class="ver" href="../../progetti-d-argilla/gcst89wivj/" target="_blank" rel="noopener">Apri →</a></div></div></div></section>
+  <section class="sec"><h2>I tuoi 5 bonus, la licenza e i fogli A1</h2><div class="grid"><div class="card"><span class="n">Bonus #1</span><h3>Manuale di modellazione a mano</h3><p>Le tecniche a lastra, a colombino e a pizzico, giunture, asciugatura, cottura e smaltatura.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/t1l00gmzm5/manuale-di-modellazione-a-mano.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/t1l00gmzm5/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Bonus #2</span><h3>Registro di cottura e del forno</h3><p>Schede per annotare forno, argilla, smalto, cono, risultati e modifiche di ogni cottura.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/6vlednerus/registro-di-cottura-e-del-forno.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/6vlednerus/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Bonus #3</span><h3>Pianificatore di progetti</h3><p>Pagine per pianificare, fare schizzi e registrare prove e risultati, dall&#x27;idea alla cottura finale.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/flprrzxe0n/pianificatore-di-progetti.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/flprrzxe0n/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Bonus #4</span><h3>Righello del ritiro</h3><p>Righelli A4 stampabili al 10% e al 12% in centimetri e pollici, in PDF, SVG e JPG.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/51pkb5mhw7/righello-del-ritiro.pdf" download>⬇ Scarica il PDF</a><a class="btn" style="margin-top:8px" href="../../progetti-d-argilla/51pkb5mhw7/righello-del-ritiro-svg-jpg.zip" download>⬇ SVG e JPG (zip)</a><a class="ver" href="../../progetti-d-argilla/51pkb5mhw7/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Bonus #5</span><h3>Calcolatore del ritiro dell&#x27;argilla</h3><p>12 pagine stampabili per provare, calcolare e registrare il ritiro del tuo impasto.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/gunjaru9xm/calcolatore-del-ritiro-dell-argilla.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/gunjaru9xm/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Inclusa</span><h3>Licenza commerciale per artigiani</h3><p>Cosa puoi fare con le sagome: realizzare e vendere i tuoi pezzi in ceramica.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/urz1fsiv2n/licenza-commerciale-per-artigiani.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/urz1fsiv2n/" target="_blank" rel="noopener">Apri →</a></div></div><div class="card"><span class="n">Per la tipografia</span><h3>Fogli A1 · pezzi interi</h3><p>Un foglio A1 per ogni progetto, con tutti i pezzi interi senza giunte: da stampare in copisteria.</p><div class="acciones"><a class="btn" href="../../progetti-d-argilla/tce6drmzwd/progetti-d-argilla-fogli-A1.pdf" download>⬇ Scarica il PDF</a><a class="ver" href="../../progetti-d-argilla/tce6drmzwd/" target="_blank" rel="noopener">Apri →</a></div></div></div></section>
+  <section class="sec"><h2>Prossimo passo</h2><ol class="pasos"><li>Salva questa pagina tra i preferiti: è il tuo accesso a vita.</li><li>Scarica la collezione che ti interessa in A4 (o in US Letter) e il Righello del ritiro.</li><li>Stampa al 100% / Dimensioni effettive e controlla con un righello la barra di 100 mm di ogni foglio.</li><li>Inizia da un progetto «Principiante» e leggi il Manuale di modellazione a mano mentre lavori.</li></ol></section>
+  <p class="foot">Per uso personale: le sagome non si condividono né si rivendono. I pezzi in ceramica che realizzi puoi venderli (vedi la licenza).</p>
+</main>
+</body>
+</html>
