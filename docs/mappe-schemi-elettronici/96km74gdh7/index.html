@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<!-- HUB DE ENTREGA (Fase 11 de /modelar, Rita). La única URL que recibe el comprador: misma ruta que la entrega provisoria.
+     Lo arma armar_hub.py desde maestro/hub.json + idiomas/<xx>/hub.<xx>.json + titulos/landing del idioma.
+     Sin OTO, sin contactos, noindex. Descarga primero en cada tarjeta (memoria/descarga-primero-en-el-hub.md).
+     El bloque marcado «bono» (comentarios de apertura y cierre) se repite una vez por bono. -->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Il tuo accesso · 120 mappe per schemi elettronici</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@600&display=swap&subset=cyrillic" rel="stylesheet">
+<style>
+  :root { --bg:#FAF8F5; --dark:#24282F; --alt:#F2F3F7; --ink:#222329; --soft:#686B71; --accent:#2A77BF; --accent-dark:#1F5C95; --gold:#F6CC73; --green:#20835A; --line:rgba(34,35,41,.16); }
+  * { box-sizing:border-box; }
+  html, body { margin:0; background:var(--bg); color:var(--ink); font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; line-height:1.5; -webkit-font-smoothing:antialiased; }
+  h1, h2, h3 { font-family:Montserrat,Inter,sans-serif; font-weight:600; line-height:1.22; margin:0; font-feature-settings:"locl" 0; } /* sin las formas búlgaras cursivas: igual que las tapas y los PDF */
+  img { display:block; max-width:100%; height:auto; }
+  .wrap { max-width:880px; margin:0 auto; padding:0 16px; }
+  .hero { background:var(--dark); color:#fff; text-align:center; padding:40px 0 72px; }
+  .badge { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#fff; background:var(--green); padding:6px 14px; border-radius:99px; }
+  .hero h1 { font-size:clamp(22px,5vw,32px); margin:18px auto 12px; max-width:720px; }
+  .hero p { color:#D9DBE0; font-size:17px; margin:0 auto; max-width:600px; }
+  .stats { display:flex; flex-wrap:wrap; justify-content:center; gap:8px; margin-top:20px; }
+  .stats span { border:1px solid rgba(246,204,115,.6); color:var(--gold); border-radius:99px; padding:6px 14px; font-weight:700; font-size:15px; }
+  .core { background:#fff; border:2px solid var(--accent); border-radius:18px; margin:-44px 0 36px; overflow:hidden; box-shadow:0 16px 36px rgba(0,0,0,.10); }
+  .core .tapa { background:var(--alt); }
+  .core .cuerpo { padding:20px 18px 22px; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); margin-bottom:6px; }
+  .core h2 { font-size:clamp(20px,4vw,26px); margin-bottom:8px; }
+  .core p { color:var(--soft); margin:0 0 16px; }
+  .btn { display:flex; align-items:center; justify-content:center; width:100%; min-height:54px; padding:12px 20px; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; font-size:18px; text-decoration:none; box-shadow:0 4px 0 var(--accent-dark); }
+  .btn:hover, .btn:focus-visible { background:var(--accent-dark); }
+  .abrir { display:block; text-align:center; margin-top:12px; font-size:15px; font-weight:600; color:var(--accent); text-decoration:none; }
+  .meta { display:block; text-align:center; margin-top:6px; font-size:13px; color:var(--soft); }
+  .sec { margin:0 0 36px; }
+  .sec > h2 { font-size:clamp(20px,4vw,26px); margin-bottom:14px; }
+  .grid { display:grid; grid-template-columns:1fr; gap:14px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px; display:grid; grid-template-columns:96px 1fr; gap:14px; align-items:start; }
+  .card img { border-radius:8px; box-shadow:0 4px 12px rgba(0,0,0,.14); }
+  .card .n { font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--accent); }
+  .card h3 { font-size:17px; margin:4px 0 6px; }
+  .card p { color:var(--soft); font-size:15px; margin:0; }
+  .card .acciones { grid-column:1 / -1; }
+  .card .btn { min-height:50px; font-size:17px; }
+  .pasos { list-style:none; counter-reset:p; margin:0; padding:0; display:grid; gap:10px; }
+  .pasos li { counter-increment:p; position:relative; background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 16px 14px 58px; }
+  .pasos li::before { content:counter(p); position:absolute; left:14px; top:12px; width:32px; height:32px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+  .nota { background:var(--alt); border-radius:16px; padding:18px; margin-bottom:12px; }
+  .nota h3 { font-size:17px; margin-bottom:6px; }
+  .nota p { margin:0; color:var(--soft); }
+  .nota .ver { display:inline-block; margin-top:10px; font-size:13px; font-weight:700; color:var(--green); }
+  .proximo { background:var(--dark); color:#fff; border-radius:16px; padding:22px 18px; }
+  .proximo h2 { color:var(--gold); font-size:22px; margin-bottom:8px; }
+  .proximo p { margin:0; color:#E6E7EA; }
+  .pie { text-align:center; color:var(--soft); font-size:13px; padding:28px 0 40px; }
+  @media (min-width:700px) {
+    .core { display:grid; grid-template-columns:1.1fr 1fr; align-items:center; }
+    .core .tapa { height:100%; display:flex; align-items:center; }
+    .core .cuerpo { padding:26px; }
+    .grid { grid-template-columns:1fr 1fr; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">✓ Acquisto confermato</span>
+    <h1>120 mappe visive per leggere gli schemi elettronici · 6 moduli con esercizi + 4 guide in regalo</h1>
+    <p>Ecco tutto ciò che hai acquistato. Scaricalo, aprilo a schermo o stampalo per il banco di lavoro.</p>
+    <div class="stats"><span>120 mappe</span><span>6 moduli</span><span>4 bonus</span></div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="core">
+    <div class="tapa"><img src="img/core.webp" width="960" height="678" alt="120 mappe per schemi elettronici"></div>
+    <div class="cuerpo">
+      <span class="tag">Prodotto principale</span>
+      <h2>120 Mappe Visive di Lettura e Interpretazione</h2>
+      <p>120 mappe in 6 moduli progressivi. In ogni mappa, un errore frequente da evitare; alla fine di ogni modulo, esercizi con le relative soluzioni; alla fine del libro, la biblioteca di consultazione.</p>
+      <a class="btn" href="120-mappe-per-schemi-elettronici.pdf" download="120-mappe-per-schemi-elettronici.pdf">⬇ Scarica il PDF</a>
+      <a class="abrir" href="120-mappe-per-schemi-elettronici.pdf" target="_blank" rel="noopener">Apri nel browser →</a>
+      <span class="meta">PDF · 153 pagine · 14,6 MB</span>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>I tuoi 4 bonus</h2>
+    <div class="grid">
+
+      <div class="card">
+        <img src="img/bono-1.webp" width="96" height="136" alt="BONUS #1" loading="lazy">
+        <div>
+          <span class="n">BONUS #1</span>
+          <h3>Atlante rapido di sigle, riferimenti e convenzioni elettroniche</h3>
+          <p>Non perderti davanti a sigle e identificativi sconosciuti. Consulta rapidamente il significato dei principali riferimenti e delle convenzioni usate negli schemi elettronici.</p>
+        </div>
+        <div class="acciones">
+          <a class="btn" href="bonus-1-atlante-rapido-di-sigle.pdf" download="bonus-1-atlante-rapido-di-sigle.pdf">⬇ Scarica il PDF</a>
+          <a class="abrir" href="bonus-1-atlante-rapido-di-sigle.pdf" target="_blank" rel="noopener">Apri nel browser →</a>
+          <span class="meta">PDF · 25 pagine · 0,6 MB</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/bono-2.webp" width="96" height="136" alt="BONUS #2" loading="lazy">
+        <div>
+          <span class="n">BONUS #2</span>
+          <h3>Diagrammi di flusso di interpretazione: da dove iniziare con lo schema?</h3>
+          <p>Hai aperto uno schema e non sai da dove iniziare? Segui diagrammi di flusso visivi che mostrano cosa osservare per primo, come individuare i blocchi e da dove seguire i collegamenti.</p>
+        </div>
+        <div class="acciones">
+          <a class="btn" href="bonus-2-diagrammi-di-interpretazione.pdf" download="bonus-2-diagrammi-di-interpretazione.pdf">⬇ Scarica il PDF</a>
+          <a class="abrir" href="bonus-2-diagrammi-di-interpretazione.pdf" target="_blank" rel="noopener">Apri nel browser →</a>
+          <span class="meta">PDF · 19 pagine · 0,5 MB</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/bono-3.webp" width="96" height="136" alt="BONUS #3" loading="lazy">
+        <div>
+          <span class="n">BONUS #3</span>
+          <h3>Guida pratica ai datasheet (schede tecniche) e ai pin</h3>
+          <p>Impara a identificare i terminali dei componenti e a trovare le informazioni importanti nei datasheet, con esempi illustrati che facilitano l&#x27;interpretazione.</p>
+        </div>
+        <div class="acciones">
+          <a class="btn" href="bonus-3-datasheet-e-pin.pdf" download="bonus-3-datasheet-e-pin.pdf">⬇ Scarica il PDF</a>
+          <a class="abrir" href="bonus-3-datasheet-e-pin.pdf" target="_blank" rel="noopener">Apri nel browser →</a>
+          <span class="meta">PDF · 25 pagine · 0,5 MB</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="img/bono-4.webp" width="96" height="136" alt="BONUS #4" loading="lazy">
+        <div>
+          <span class="n">BONUS #4</span>
+          <h3>Checklist di verifica dello schema prima di misurare</h3>
+          <p>Evita le verifiche per tentativi. Tieni una checklist pratica per controllare collegamenti, riferimenti, pin e informazioni essenziali prima di iniziare le misurazioni.</p>
+        </div>
+        <div class="acciones">
+          <a class="btn" href="bonus-4-checklist-prima-di-misurare.pdf" download="bonus-4-checklist-prima-di-misurare.pdf">⬇ Scarica il PDF</a>
+          <a class="abrir" href="bonus-4-checklist-prima-di-misurare.pdf" target="_blank" rel="noopener">Apri nel browser →</a>
+          <span class="meta">PDF · 13 pagine · 0,3 MB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <h2>Da dove iniziare</h2>
+    <ol class="pasos">
+      <li>Scarica i 5 PDF e salvali sul telefono o sul computer.</li>
+      <li>Inizia dalla mappa 001 e segui i moduli in ordine: ognuno si appoggia al precedente.</li>
+      <li>Al termine di ogni modulo, risolvi i suoi esercizi e confrontali con le soluzioni.</li>
+      <li>Quando apri uno schema reale, tieni a portata di mano i 4 bonus.</li>
+    </ol>
+  </section>
+
+  <section class="sec">
+    <div class="nota"><h3>La tua biblioteca di consultazione</h3><p>In fondo al libro principale trovi l&#x27;indice alfabetico: cerca il termine e vai dritto alla mappa in cui è spiegato.</p></div>
+    <div class="nota"><h3>Salva questo link</h3><p>Questa pagina è il tuo accesso al materiale in qualsiasi momento.</p></div>
+    <div class="nota"><h3>Aggiornamenti inclusi</h3><p>Quando ci sarà una nuova versione delle mappe o dei bonus, comparirà proprio qui, allo stesso link, senza alcun costo aggiuntivo.</p><span class="ver">Versione del 01/12/2026</span></div>
+  </section>
+
+  <section class="proximo">
+    <h2>Prossimo passo</h2>
+    <p>Scarica il libro principale e apri la mappa 001. Poi prendi uno schema reale e seguilo con il percorso in 5 passi della mappa 020.</p>
+  </section>
+</main>
+<footer class="pie">©️ Tutti i diritti riservati.</footer>
+</body>
+</html>
